@@ -46,7 +46,8 @@ Forbidden Forest: previously identified as 384 Jake Thomas Road; confirm venue e
 
 - 9:00 AM ET: Hotel breakfast, relaxed start.
 - 10:30 AM ET: WonderWorks, 100 Music Road; allow 3–4 hours or longer.
-- Lunch during or after visit; afternoon and supper flexible, optional hotel pool.
+- Lunch during or after visit; afternoon flexible, optional hotel pool.
+- 6:30 PM ET: Supper at Fuddruckers, 168 Collier Drive, Sevierville, TN 37862. Phone 865-453-2221. Current Sunday hours 11 AM–9 PM; recheck before trip. https://www.fuddruckers.com/sevierville
 - Current hours 9 AM–9 PM daily; free parking. Spring break crowds likely. Wear closed-toe shoes; some activities have height/weight restrictions.
 - Budget $130–145 for two adults and two children, assuming both children qualify for ages 4–12; April 2027 prices not confirmed.
 - [Official tickets](https://www.wonderworksonline.com/pigeon-forge/location-info/ticket-prices/) and [FAQ](https://www.wonderworksonline.com/pigeon-forge/location-info/frequently-asked-questions/).
