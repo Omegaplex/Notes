@@ -1,0 +1,73 @@
+# Pigeon Forge — April 2–5, 2027
+
+Family trip for two adults and two children. Working itinerary; only the hotel and Forbidden Forest reservation are confirmed.
+
+All destination times are Eastern (EDT). Russell Springs is Central (CDT), one hour behind.
+
+## Lodging — confirmed
+
+- Hampton Inn Pigeon Forge, 2497 Teaster Lane, Pigeon Forge, TN 37863
+- Phone: 865-365-1588
+- Check-in Friday April 2, after 4 PM ET; checkout Monday April 5 before 11 AM ET.
+- Intended room: king bed and sleeper sofa. Verify room type and final price in confirmation email; earlier estimate was $714 including tax.
+- Breakfast and parking included per earlier research; indoor pool planned.
+- Confirmation details remain in Gmail (not copied into repository).
+
+## Friday, April 2 — Travel
+
+| Time | Plan |
+|---|---|
+| 4:00 PM CT / 5:00 PM ET | Leave Russell Springs |
+| 8:30–9:30 PM ET | Tentative arrival window, allowing roughly 3.5–4.5 hours for travel and stops; routing not verified |
+| On arrival | Supper at Mellow Mushroom, then hotel check-in |
+
+Mellow Mushroom, 2485 Parkway (not the Island location), 865-286-2229. Currently lists Friday hours 11 AM–11 PM ET. If delayed, order takeout ahead or choose a meal en route. Notify hotel of late arrival if needed.
+
+https://www.mellowmushroom.com/locations/tn/pigeon-forge/2485-parkway/
+
+## Saturday, April 3 — Magic day
+
+| Time (ET) | Plan |
+|---|---|
+| 8:30 AM | Hotel breakfast |
+| 10:00 AM | MagiQuest (tentative; confirm opening hours) |
+| Noon | Lunch, undecided |
+| Afternoon | Hotel pool, rest, optional shopping |
+| 6:00 PM | Supper, undecided |
+| 8:30 PM | Leave hotel for Forbidden Forest; allow parking/check-in buffer |
+| 9:15 PM | Harry Potter: A Forbidden Forest Experience — confirmed reservation time |
+| 10:30–11:00 PM | Approximate finish/return window, subject to event duration |
+
+MagiQuest: 2491 Parkway, roughly 0.27 miles / 5-minute walk from hotel based on earlier routing. Consider 90-minute classic wand package for each girl; earlier estimate $61.98 plus tax for two children, adult accompaniment policy and prices to reconfirm. https://www.magiquestpf.com/pricing/
+
+Forbidden Forest: previously identified as 384 Jake Thomas Road; confirm venue entrance, parking, arrival requirements and all four admissions in ticket email/app. Screenshot shows one Deluxe Digital Photo Package ticket, not proof of four admissions. Earlier mapped drive from hotel was 1.7 miles / 6 minutes; drive rather than walk late at night. Bring layers and comfortable shoes.
+
+## Sunday, April 4 — Flexible day
+
+- Sleep in and eat hotel breakfast.
+- Possible Gatlinburg day, aquarium, downtown browsing, or a relaxed Pigeon Forge day at The Island. No attraction selected yet.
+- Leave room for pool time and a family supper.
+
+## Monday, April 5 — Home
+
+- Hotel breakfast, pack and check out before 11 AM ET.
+- Drive home in the morning; gain one hour crossing into Central time.
+
+## Budget (working estimates)
+
+| Item | Estimate |
+|---|---:|
+| Hotel | $714 (replace with actual booking total) |
+| MagiQuest | $62 + tax (optional) |
+| Friday supper | $50–75 planning allowance |
+| Other meals, fuel, Sunday activity | TBD |
+| Forbidden Forest | Already reserved; actual cost TBD |
+
+## Before leaving
+
+- [ ] Verify hotel room configuration, final total and cancellation policy.
+- [ ] Verify Forbidden Forest admissions for everyone and event arrival instructions.
+- [ ] Confirm MagiQuest package prices and hours.
+- [ ] Recheck restaurant hours and driving route closer to trip.
+- [ ] Decide Sunday activities and remaining meals.
+- [ ] Pack swimwear, walking shoes, rain layers and chargers.
