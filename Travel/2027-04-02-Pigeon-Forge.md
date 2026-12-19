@@ -42,11 +42,14 @@ MagiQuest: 2491 Parkway, roughly 0.27 miles / 5-minute walk from hotel based on 
 
 Forbidden Forest: previously identified as 384 Jake Thomas Road; confirm venue entrance, parking, arrival requirements and all four admissions in ticket email/app. Screenshot shows one Deluxe Digital Photo Package ticket, not proof of four admissions. Earlier mapped drive from hotel was 1.7 miles / 6 minutes; drive rather than walk late at night. Bring layers and comfortable shoes.
 
-## Sunday, April 4 — Flexible day
+## Sunday, April 4 — WonderWorks (tentative)
 
-- Sleep in and eat hotel breakfast.
-- Possible Gatlinburg day, aquarium, downtown browsing, or a relaxed Pigeon Forge day at The Island. No attraction selected yet.
-- Leave room for pool time and a family supper.
+- 9:00 AM ET: Hotel breakfast, relaxed start.
+- 10:30 AM ET: WonderWorks, 100 Music Road; allow 3–4 hours or longer.
+- Lunch during or after visit; afternoon and supper flexible, optional hotel pool.
+- Current hours 9 AM–9 PM daily; free parking. Spring break crowds likely. Wear closed-toe shoes; some activities have height/weight restrictions.
+- Budget $130–145 for two adults and two children, assuming both children qualify for ages 4–12; April 2027 prices not confirmed.
+- [Official tickets](https://www.wonderworksonline.com/pigeon-forge/location-info/ticket-prices/) and [FAQ](https://www.wonderworksonline.com/pigeon-forge/location-info/frequently-asked-questions/).
 
 ## Monday, April 5 — Home
 
