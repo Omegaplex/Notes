@@ -31,7 +31,7 @@ https://www.mellowmushroom.com/locations/tn/pigeon-forge/2485-parkway/
 |---|---|
 | 8:30 AM | Hotel breakfast |
 | 10:00 AM | MagiQuest (tentative; confirm opening hours) |
-| Noon | Lunch, undecided |
+| Noon | Lunch at Pigeon Forge Deli |
 | Afternoon | Hotel pool, rest, optional shopping |
 | 6:00 PM | Supper, undecided |
 | 8:30 PM | Leave hotel for Forbidden Forest; allow parking/check-in buffer |
