@@ -34,7 +34,6 @@ https://www.mellowmushroom.com/locations/tn/pigeon-forge/2485-parkway/
 | Noon | Lunch at Pigeon Forge Deli |
 | Afternoon | Hotel pool, rest, optional shopping |
 | 6:00 PM | Fast food for supper |
-| 7:00 PM | Funnel Cake Shop for dessert (tentative time) |
 | 8:30 PM | Leave hotel for Forbidden Forest; allow parking/check-in buffer |
 | 9:15 PM | Harry Potter: A Forbidden Forest Experience — confirmed reservation time |
 | 10:30–11:00 PM | Approximate finish/return window, subject to event duration |
@@ -52,6 +51,8 @@ Forbidden Forest: previously identified as 384 Jake Thomas Road; confirm venue e
 - Current hours 9 AM–9 PM daily; free parking. Spring break crowds likely. Wear closed-toe shoes; some activities have height/weight restrictions.
 - Budget $130–145 for two adults and two children, assuming both children qualify for ages 4–12; April 2027 prices not confirmed.
 - [Official tickets](https://www.wonderworksonline.com/pigeon-forge/location-info/ticket-prices/) and [FAQ](https://www.wonderworksonline.com/pigeon-forge/location-info/frequently-asked-questions/).
+
+- Sunday evening: Funnel Cake Shop for dessert after Fuddruckers; location and hours to confirm.
 
 ## Monday, April 5 — Home
 
