@@ -40,7 +40,7 @@ https://www.mellowmushroom.com/locations/tn/pigeon-forge/2485-parkway/
 
 MagiQuest: 2491 Parkway, roughly 0.27 miles / 5-minute walk from hotel based on earlier routing. Consider 90-minute classic wand package for each girl; earlier estimate $61.98 plus tax for two children, adult accompaniment policy and prices to reconfirm. https://www.magiquestpf.com/pricing/
 
-Forbidden Forest: previously identified as 384 Jake Thomas Road; confirm venue entrance, parking, arrival requirements and all four admissions in ticket email/app. Screenshot shows one Deluxe Digital Photo Package ticket, not proof of four admissions. Earlier mapped drive from hotel was 1.7 miles / 6 minutes; drive rather than walk late at night. Bring layers and comfortable shoes.
+Forbidden Forest — confirmed: Saturday April 3, 2027 at 9:15 PM ET, 384 Jake Thomas Road, Pigeon Forge. Four Deluxe | Family Deluxe Bundle Admission tickets (minimum four tickets, maximum two adults), confirmed by booking email screenshot. One Deluxe Digital Photo Package also shown in earlier ticket screenshot. Ticket IDs remain in email/app. Confirm entrance, parking and arrival instructions before travel. Earlier mapped drive from hotel was 1.7 miles / 6 minutes; drive rather than walk late at night. Bring layers and comfortable shoes.
 
 ## Sunday, April 4 — WonderWorks (tentative)
 
@@ -67,12 +67,13 @@ Forbidden Forest: previously identified as 384 Jake Thomas Road; confirm venue e
 | MagiQuest | $62 + tax (optional) |
 | Friday supper | $50–75 planning allowance |
 | Other meals, fuel, Sunday activity | TBD |
-| Forbidden Forest | Already reserved; actual cost TBD |
+| Forbidden Forest | Confirmed: four Deluxe family admissions and digital photo package; actual cost TBD |
 
 ## Before leaving
 
 - [ ] Verify hotel room configuration, final total and cancellation policy.
-- [ ] Verify Forbidden Forest admissions for everyone and event arrival instructions.
+- [x] Verify Forbidden Forest admissions for everyone (four Deluxe family admissions confirmed).
+- [ ] Recheck Forbidden Forest event arrival instructions.
 - [ ] Confirm MagiQuest package prices and hours.
 - [ ] Recheck restaurant hours and driving route closer to trip.
 - [ ] Decide Sunday activities and remaining meals.
